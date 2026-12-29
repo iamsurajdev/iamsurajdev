@@ -1,20 +1,15 @@
-// Redraws everything in assets/ and refreshes the Medium list in README.md.
+// Redraws the star trails in assets/ and refreshes the Medium list in README.md.
 // No dependencies.
 //
 //   GITHUB_TOKEN=$(gh auth token) node scripts/update.mjs
 
 import { readFile, writeFile } from 'node:fs/promises'
-import { drawPlanet, getPlanet } from './planet.mjs'
 import { drawSky } from './sky.mjs'
-import { drawSystem } from './system.mjs'
 import { themes } from './theme.mjs'
 
 const USER = 'iamsurajdev'
 const POSTS = 4
 const root = new URL('../', import.meta.url)
-
-const save = (name, draw) => Promise.all(Object.entries(themes).map(([mode, theme]) =>
-  writeFile(new URL(`assets/${name}-${mode}.svg`, root), draw(theme))))
 
 async function getDays() {
   const res = await fetch('https://api.github.com/graphql', {
@@ -58,16 +53,16 @@ async function updatePosts() {
   await writeFile(file, readme.replace(block, (_, start, end) => start + posts + end))
 }
 
-const jobs = {
-  sky: async () => { const days = await getDays(); await save('sky', (t) => drawSky(days, t)) },
-  planet: async () => { const planet = await getPlanet(); await save('planet', (t) => drawPlanet(planet, t)) },
-  system: () => save('system', drawSystem),
-  posts: updatePosts,
+async function updateSky() {
+  const days = await getDays()
+  await Promise.all(Object.entries(themes).map(([mode, theme]) =>
+    writeFile(new URL(`assets/sky-${mode}.svg`, root), drawSky(days, theme))))
 }
 
-// One source being down shouldn't stop the rest: its old version stays on the page.
-const results = await Promise.allSettled(Object.values(jobs).map((job) => job()))
+// One source being down shouldn't stop the other: its old version stays on the page.
+const names = ['Sky', 'Posts']
+const results = await Promise.allSettled([updateSky(), updatePosts()])
 results.forEach((r, i) => {
-  if (r.status === 'rejected') console.warn(`${Object.keys(jobs)[i]} not refreshed: ${r.reason.message}`)
+  if (r.status === 'rejected') console.warn(`${names[i]} not refreshed: ${r.reason.message}`)
 })
 if (results.every((r) => r.status === 'rejected')) process.exitCode = 1

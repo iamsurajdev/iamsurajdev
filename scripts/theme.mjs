@@ -1,13 +1,11 @@
 export const themes = {
   dark: {
-    bg: '#080b12', ink: '#e6ebf4', dim: '#7f8a9c', line: '#222a38', land: '#2f3a4d',
-    amber: '#ffb454', blue: '#6cb8ff', red: '#ff6b5e', green: '#6fd6a8',
+    ink: '#e6ebf4',
     sky: ['#04060d', '#0a1122', '#1d2233', '#4a3a35'], water: ['#1c1c26', '#05070d'], bridge: '#020308',
     trails: ['#ffffff', '#cfe0ff', '#a9c8ff', '#fff0d2', '#ffcf9c'],
   },
   light: {
-    bg: '#f7f5ef', ink: '#1a2130', dim: '#667085', line: '#dcd7ca', land: '#c3beb0',
-    amber: '#b8620b', blue: '#1c67a8', red: '#c0392b', green: '#1f7a55',
+    ink: '#1a2130',
     sky: ['#f7f5ef', '#f5f0e5', '#f3e6d2', '#efd3b0'], water: ['#e6d6bf', '#f3eee2'], bridge: '#1a2130',
     trails: ['#1a2130', '#34435f', '#1c4f80', '#6a5a45', '#a4541c'],
   },

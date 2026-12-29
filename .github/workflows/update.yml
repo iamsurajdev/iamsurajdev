@@ -2,7 +2,7 @@ name: Refresh the page
 
 on:
   schedule:
-    - cron: '30 2 * * *' # every day, 8:00 in Kolkata
+    - cron: '30 2 * * 1' # Mondays, 8:00 in Kolkata
   workflow_dispatch:
 
 permissions:
