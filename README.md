@@ -9,31 +9,17 @@
 
 I'm a self-taught engineer from Kolkata, and these days a co-founder too. No CS degree. I started coding in 2020 because I had to figure things out myself, and I never stopped.
 
-For about four years, writing software was the whole job. In 2025 I moved to the customer's side of the table: discovery calls, solution design, demos, and the questions a client's CTO has been saving up. I still build. It just isn't the main thing any more.
+I've been writing software for about six years. Towards the end of that, I slowly moved to the customer's side of the table: first a few discovery calls, then solution design, demos, and the questions a client's CTO has been saving up. I still build. It just isn't the main thing any more.
 
 ## Now: Bindu
 
 I'm co-founder and COO of [Bindu](https://getbindu.com). The EU's trade rules ask importers for facts only their suppliers have: where the coffee grew, who caught the fish, how the steel was made. Bindu asks those suppliers, checks their answers and gets the filing ready. If you get in touch, I'm the one you'll speak with, usually about which rules hit your goods and what proof is missing. The part that lets AI agents work together is [open source](https://github.com/GetBindu/Bindu).
 
-## The trail so far
+## Industries I've worked with
 
-**Fintech.** A pawnbroking platform for Singapore and Malaysia, built from scratch out of two governments' compliance documents. It grew to 10+ tenants and around 10,000 daily users, with weighing scales, fingerprint scanners and thermal printers wired in at the branches. [The full story](https://medium.com/@iamsurajdev/how-we-built-a-multi-tenant-saas-platform-for-regulated-fintech-across-two-countries-4d772614f26d).
+Fintech, healthcare, automotive, social, manufacturing, logistics and government.
 
-**Healthcare.** APIs and web modules for a platform that served 3M+ users during the Philippines' national COVID vaccination rollout.
-
-**Automotive.** Design work: an in-car voice assistant that runs on the device and speaks several languages, and a LangChain platform on Azure for freeze frame data.
-
-**Social.** A feed for 5,000+ posts in all sorts of formats, including the move from MySQL to MongoDB.
-
-**Manufacturing, logistics and government.** More systems where the rules matter as much as the code.
-
-**The client's side.** The technical half of enterprise deals across the UK, US, Singapore, Malaysia and Dubai, from the first call to closing in person in Singapore.
-
-## After hours
-
-[EONET Map](https://eonetapp.netlify.app/) puts live wildfires, storms, volcanoes and earthquakes on a world map ([code](https://github.com/iamsurajdev/eonet-map)). [SkyWatch](https://github.com/iamsurajdev/skywatch) is next: every plane and satellite above you right now. Only the scaffolding is up so far.
-
-Books I keep going back to: *The Psychology of Money*, *Atomic Habits* and *Rework* ([why](https://github.com/iamsurajdev/books-i-love)).
+I learned something from every one of them. Fintech had me reading the pawnbroking laws of two countries before I could write a line of code, and [I wrote that story down](https://medium.com/@iamsurajdev/how-we-built-a-multi-tenant-saas-platform-for-regulated-fintech-across-two-countries-4d772614f26d).
 
 ## Writing
 
@@ -46,6 +32,6 @@ Books I keep going back to: *The Psychology of Money*, *Atomic Habits* and *Rewo
 
 ## Talk to me
 
-[LinkedIn](https://www.linkedin.com/in/iamsurajdev/) or [Medium](https://medium.com/@iamsurajdev).
+I'm on [LinkedIn](https://www.linkedin.com/in/iamsurajdev/).
 
 <sub>The sky is drawn from my real contributions by [a small script](./scripts/sky.mjs) and refreshed every Monday. Borrow it if you like.</sub>
